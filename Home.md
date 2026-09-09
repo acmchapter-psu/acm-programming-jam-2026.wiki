@@ -105,3 +105,31 @@ workshop-content/
 └── day-three/
     ├── assets/
     └── day-3-deployment-discovery-optimization.html
+
+## Participant Preparation
+
+Participants should have:
+
+- A GitHub account
+- Visual Studio Code
+- Git
+- Node.js and npm
+- A modern web browser
+- A Firebase account
+- A Vercel account
+- Access to an AI coding assistant
+
+## Recommended Wiki Pages
+
+- [Workshop Overview](Workshop-Overview)
+- [Day 1 — Planning and Development](Day-1)
+- [Day 2 — Firebase and Debugging](Day-2)
+- [Day 3 — Deployment and Optimization](Day-3)
+- [University Portal Demo](University-Portal-Demo)
+- [Software Setup](Software-Setup)
+- [Troubleshooting](Troubleshooting)
+- [Frequently Asked Questions](FAQ)
+
+## Important Reminder
+
+AI should support your reasoning—not replace it. Participants remain responsible for understanding, reviewing, testing, and explaining the code they submit.
