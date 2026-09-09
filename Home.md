@@ -105,6 +105,7 @@ workshop-content/
 └── day-three/
     ├── assets/
     └── day-3-deployment-discovery-optimization.html
+```
 
 ## Participant Preparation
 
