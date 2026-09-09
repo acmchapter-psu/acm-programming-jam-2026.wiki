@@ -25,8 +25,8 @@
 
 ### External Links
 
-- [Official Event Website](https://ai-programming-jam.shoug-tech.com/)
-- [Event Repository](https://github.com/Shoug-Alomran/acm-programming-jam-2026)
+- [Official Event Website](https://acmchapter-psu.github.io/acm-programming-jam-2026/index.html/)
+- [Event Repository](https://github.com/acmchapter-psu/acm-programming-jam-2026)
 - [University Portal Repository](https://github.com/Shoug-Alomran/University-Portal)
 - [Deployed University Portal](https://university-portal.shoug-tech.com/)
 
