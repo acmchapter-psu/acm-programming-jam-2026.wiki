@@ -120,7 +120,7 @@ Participants should have:
 - A Vercel account
 - Access to an AI coding assistant
 
-## Recommended Wiki Pages
+## Wiki Navigation
 
 - [Workshop Overview](Workshop-Overview)
 - [Day 1 — Planning and Development](Day-1)
